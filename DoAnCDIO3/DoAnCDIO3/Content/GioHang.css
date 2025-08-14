@@ -1,0 +1,81 @@
+﻿
+/* Bảng giỏ hàng */
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.cart-table th,
+.cart-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.cart-table th {
+    background-color: #f4f4f4;
+    font-weight: bold;
+}
+
+/* Ô số lượng */
+.txt-soluong {
+    text-align: center;
+    padding: 4px;
+    width: 50px;
+}
+
+/* Khu vực chứa các nút */
+.cart-actions {
+    text-align: right;
+    margin-top: 10px;
+}
+
+/* Nút thao tác chung */
+.btn-action {
+    padding: 10px 15px;
+    margin: 10px 5px;
+    border: none;
+    color: white;
+    font-size: 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    background-color: #3498db;
+}
+
+    .btn-action i {
+        margin-right: 5px;
+    }
+
+    .btn-action:hover {
+        background-color: #2980b9;
+    }
+
+/* Nút xóa */
+.btn-delete {
+    background-color: #e74c3c;
+}
+
+    .btn-delete:hover {
+        background-color: #c0392b;
+    }
+
+/* Nút mua */
+.btn-buy {
+    background-color: #2ecc71;
+}
+
+    .btn-buy:hover {
+        background-color: #27ae60;
+    }
+
+.empty-message {
+    font-size: 18px;
+    color: #888;
+    text-align: center;
+    margin: 30px 0;
+    font-style: italic;
+}
+
